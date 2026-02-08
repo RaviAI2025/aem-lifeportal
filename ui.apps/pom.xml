@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.lifeportal</groupId>
+        <artifactId>aem-lifeportal</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>aem-lifeportal.ui.apps</artifactId>
+    <packaging>content-package</packaging>
+    <name>AEM Lifeportal - UI Apps</name>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.jackrabbit</groupId>
+                <artifactId>filevault-package-maven-plugin</artifactId>
+                <configuration>
+                    <group>com.lifeportal</group>
+                    <name>aem-lifeportal.ui.apps</name>
+                    <packageType>application</packageType>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.lifeportal</groupId>
+            <artifactId>aem-lifeportal.core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+</project>
